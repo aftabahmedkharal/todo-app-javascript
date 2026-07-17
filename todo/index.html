@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List using Javascript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Todo List</h1>
+    <form class="formm">
+        <h2>Add Todo</h2>
+        <p style="margin-left: 5px; font-size: larger;">Title</p>
+        <input type="text"  placeholder="Enter title" required>
+        <p style="margin-left: 5px; font-size: larger;">Description</p>
+        <input type="text" placeholder="Enter the Description" required>
+        <button  type="button" class="btn" onclick="addtodo()">Add Todo</button>
+
+    </form>
+    <h2 style="margin-left: 50px;">Todos</h2>
+    <div id="todos">
+        
+    </div>
+    
+    <footer>
+        <p>Copyright &copy; MyTodoList.com </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
